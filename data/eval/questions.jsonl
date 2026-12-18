@@ -1,0 +1,300 @@
+{"qid": 0, "question": "How does Python handle the evaluation order of augmented assignment statements?", "gold_chunk": 9621, "gold_doc": "reference/simple_stmts"}
+{"qid": 1, "question": "How can I pass data in the URL itself for a GET request using urllib?", "gold_chunk": 1196, "gold_doc": "howto/urllib2"}
+{"qid": 2, "question": "How can I avoid crashes when loading multiple Python extension modules in the same process?", "gold_chunk": 660, "gold_doc": "howto/isolating-extensions"}
+{"qid": 3, "question": "Can I use the `spawn*` functions on Windows?", "gold_chunk": 5395, "gold_doc": "library/os"}
+{"qid": 4, "question": "How do I convert a Python object to a string format that can be easily stored or sent to another machine?", "gold_chunk": 9884, "gold_doc": "tutorial/inputoutput"}
+{"qid": 5, "question": "How can I execute a custom initialization file for the readline library?", "gold_chunk": 5928, "gold_doc": "library/readline"}
+{"qid": 6, "question": "How do I remove quotes from the start and end of a string in Python?", "gold_chunk": 3433, "gold_doc": "library/email.utils"}
+{"qid": 7, "question": "How do I choose examples to include in a docstring to make it useful for testing?", "gold_chunk": 3194, "gold_doc": "library/doctest"}
+{"qid": 8, "question": "How do I create a parser that can parse a message body from a bytes-like object?", "gold_chunk": 3384, "gold_doc": "library/email.parser"}
+{"qid": 9, "question": "How do I get the coordinates of the top-left corner of a sash in a paned window?", "gold_chunk": 7551, "gold_doc": "library/tkinter"}
+{"qid": 10, "question": "How do I pack an integer in big-endian byte order using the struct module?", "gold_chunk": 6672, "gold_doc": "library/struct"}
+{"qid": 11, "question": "How do I specify a module-relative path in a test filename that is OS-independent?", "gold_chunk": 3147, "gold_doc": "library/doctest"}
+{"qid": 12, "question": "How do I use a future statement to import new features in a module before they are officially added to Python?", "gold_chunk": 9646, "gold_doc": "reference/simple_stmts"}
+{"qid": 13, "question": "How can I specify a custom line separator for a folded header in Python?", "gold_chunk": 3302, "gold_doc": "library/email.header"}
+{"qid": 14, "question": "How do I get an upper bound on the similarity ratio of two sequences without having to compute the full ratio?", "gold_chunk": 3032, "gold_doc": "library/difflib"}
+{"qid": 15, "question": "What happens to the error callback when the target function in imap() fails?", "gold_chunk": 4997, "gold_doc": "library/multiprocessing"}
+{"qid": 16, "question": "Why does passing `input=None` to `subprocess.run()` behave the same as `input=b''`?", "gold_chunk": 6752, "gold_doc": "library/subprocess"}
+{"qid": 17, "question": "How can I automatically skip a byte-order mark when reading a UTF-8 encoded file?", "gold_chunk": 1179, "gold_doc": "howto/unicode"}
+{"qid": 18, "question": "How does the email package handle 8-bit encoded email bodies when the Content-Transfer-Encoding is specified?", "gold_chunk": 3219, "gold_doc": "library/email.compat32-message"}
+{"qid": 19, "question": "How do I get the non-overlapping matching subsequences between two sequences?", "gold_chunk": 3028, "gold_doc": "library/difflib"}
+{"qid": 20, "question": "How can I store module-specific state in a way that won't crash when users modify the module's __dict__ from Python code?", "gold_chunk": 666, "gold_doc": "howto/isolating-extensions"}
+{"qid": 21, "question": "How can I change the value of a generator's internal state when calling its send method?", "gold_chunk": 550, "gold_doc": "howto/functional"}
+{"qid": 22, "question": "How can you start multiple threads in Python and wait for them to finish without blocking the main thread?", "gold_chunk": 7108, "gold_doc": "library/threading"}
+{"qid": 23, "question": "How do I get nodes in a graph in topological order without calling prepare() and done()?", "gold_chunk": 3683, "gold_doc": "library/graphlib"}
+{"qid": 24, "question": "How do I calculate the population variance of a dataset, and can I specify a custom mean to use?", "gold_chunk": 6582, "gold_doc": "library/statistics"}
+{"qid": 25, "question": "How do I handle exceptions raised by a RequestHandlerClass instance in a socketserver?", "gold_chunk": 6302, "gold_doc": "library/socketserver"}
+{"qid": 26, "question": "How do I see the underlying Tcl/Tk commands that Tkinter uses internally?", "gold_chunk": 7358, "gold_doc": "library/tkinter"}
+{"qid": 27, "question": "How does shlex handle quoted characters when parsing words in non-POSIX mode?", "gold_chunk": 6065, "gold_doc": "library/shlex"}
+{"qid": 28, "question": "How do I remove a directory from the search path for imported extension modules?", "gold_chunk": 5369, "gold_doc": "library/os"}
+{"qid": 29, "question": "Why does using 'object' as a type in a function return type cause a type error when assigning the result to a variable of a more specialized type?", "gold_chunk": 7868, "gold_doc": "library/typing"}
+{"qid": 30, "question": "How can I specify a custom test runner when calling the unittest.main function?", "gold_chunk": 8286, "gold_doc": "library/unittest"}
+{"qid": 31, "question": "How can I get the name of the first day of the week in a locale-specific way?", "gold_chunk": 4428, "gold_doc": "library/locale"}
+{"qid": 32, "question": "How can I make a class with an __iter__ method considered a subclass of MyIterable?", "gold_chunk": 1258, "gold_doc": "library/abc"}
+{"qid": 33, "question": "How can I get a list of all available network addresses without specifying any options?", "gold_chunk": 6220, "gold_doc": "library/socket"}
+{"qid": 34, "question": "How does the pickle module determine the module namespace to look up an object's local name when pickling a string?", "gold_chunk": 5566, "gold_doc": "library/pickle"}
+{"qid": 35, "question": "How do I know when the decompression process has finished?", "gold_chunk": 8985, "gold_doc": "library/zlib"}
+{"qid": 36, "question": "How do I run a Python script with annotated module imports?", "gold_chunk": 7655, "gold_doc": "library/trace"}
+{"qid": 37, "question": "How can I get the next sibling of a node in Python?", "gold_chunk": 8675, "gold_doc": "library/xml.dom"}
+{"qid": 38, "question": "How do I get the annotations of a class and its base classes, with the annotations on earlier classes taking precedence?", "gold_chunk": 7964, "gold_doc": "library/typing"}
+{"qid": 39, "question": "How do I specify a Python function to run when creating a zip archive?", "gold_chunk": 8905, "gold_doc": "library/zipapp"}
+{"qid": 40, "question": "What happens if I try to marshal a value that contains an unsupported type?", "gold_chunk": 4758, "gold_doc": "library/marshal"}
+{"qid": 41, "question": "How can I save the profiling data to a file?", "gold_chunk": 5685, "gold_doc": "library/profile"}
+{"qid": 42, "question": "How can I match any character that is not a decimal digit in a regular expression?", "gold_chunk": 5866, "gold_doc": "library/re"}
+{"qid": 43, "question": "How do I remove an element from a Counter object if its count is zero?", "gold_chunk": 2192, "gold_doc": "library/collections"}
+{"qid": 44, "question": "How do I implement a custom comparison method for a class that has been decorated with @total_ordering?", "gold_chunk": 3592, "gold_doc": "library/functools"}
+{"qid": 45, "question": "How to remove existing mouse-move event bindings from a turtle object?", "gold_chunk": 7772, "gold_doc": "library/turtle"}
+{"qid": 46, "question": "How do I access command-line arguments in Python?", "gold_chunk": 9955, "gold_doc": "tutorial/stdlib"}
+{"qid": 47, "question": "How can I set flags atomically when creating a socket in Python?", "gold_chunk": 6204, "gold_doc": "library/socket"}
+{"qid": 48, "question": "How do I generate a Unix C compiler error message with the source file name and line number?", "gold_chunk": 6060, "gold_doc": "library/shlex"}
+{"qid": 49, "question": "How do I ensure my class's hash value doesn't change if its mutable attributes are modified?", "gold_chunk": 9205, "gold_doc": "reference/datamodel"}
+{"qid": 50, "question": "Can a module be considered a package if it contains a certain attribute?", "gold_chunk": 9495, "gold_doc": "reference/import"}
+{"qid": 51, "question": "How do I check if daylight saving time is enabled in Python?", "gold_chunk": 7204, "gold_doc": "library/time"}
+{"qid": 52, "question": "How does Python handle invalid mathematical operations, such as sqrt(-1.0) or log(0.0)?", "gold_chunk": 4818, "gold_doc": "library/math"}
+{"qid": 53, "question": "How do I parse an email message from a stream that might block waiting for more input?", "gold_chunk": 3379, "gold_doc": "library/email.parser"}
+{"qid": 54, "question": "How do I open a URL in a new tab using the Python webbrowser module?", "gold_chunk": 8547, "gold_doc": "library/webbrowser"}
+{"qid": 55, "question": "How do I access a class attribute in a custom class?", "gold_chunk": 9149, "gold_doc": "reference/datamodel"}
+{"qid": 56, "question": "How can I prevent a potential race condition when searching for a dynamically created module?", "gold_chunk": 4070, "gold_doc": "library/importlib"}
+{"qid": 57, "question": "How can I get the default font used by a Button widget?", "gold_chunk": 7324, "gold_doc": "library/tkinter.ttk"}
+{"qid": 58, "question": "What happens when I call read() on a non-blocking stream?", "gold_chunk": 4239, "gold_doc": "library/io"}
+{"qid": 59, "question": "How do I get help with logging issues in Python if I'm stuck?", "gold_chunk": 918, "gold_doc": "howto/logging"}
+{"qid": 60, "question": "What is the maximum precision of the random float generated by the random() function?", "gold_chunk": 5802, "gold_doc": "library/random"}
+{"qid": 61, "question": "What newline characters are accepted by Python APIs when embedding source code strings?", "gold_chunk": 9561, "gold_doc": "reference/lexical_analysis"}
+{"qid": 62, "question": "What is the default SSL certificate verification mode for a client-side socket?", "gold_chunk": 6442, "gold_doc": "library/ssl"}
+{"qid": 63, "question": "How can I temporarily increase the maximum number of digits in a string when converting between an integer and a string in Python?", "gold_chunk": 7062, "gold_doc": "library/test"}
+{"qid": 64, "question": "How to pack a bytes object into a buffer with a specific offset?", "gold_chunk": 6666, "gold_doc": "library/struct"}
+{"qid": 65, "question": "What happens when you try to store a non-string value in a dbm database?", "gold_chunk": 2865, "gold_doc": "library/dbm"}
+{"qid": 66, "question": "How do I keep a copy of the attributes of an element in a SAX parser?", "gold_chunk": 8811, "gold_doc": "library/xml.sax.handler"}
+{"qid": 67, "question": "How do I capture both stdout and stderr of a subprocess in Python?", "gold_chunk": 6697, "gold_doc": "library/subprocess"}
+{"qid": 68, "question": "How can I disassemble Python bytecode from a compiled source file using the dis module?", "gold_chunk": 3050, "gold_doc": "library/dis"}
+{"qid": 69, "question": "Why is using the built-in sort function faster than implementing my own sorting algorithm?", "gold_chunk": 186, "gold_doc": "faq/programming"}
+{"qid": 70, "question": "How can I create a UUID from a string of 32 hexadecimal digits?", "gold_chunk": 8427, "gold_doc": "library/uuid"}
+{"qid": 71, "question": "When defining a class, what happens to instance attributes that have the same name as class attributes?", "gold_chunk": 9701, "gold_doc": "tutorial/classes"}
+{"qid": 72, "question": "How can I retrieve the matched groups from a match object, and what happens if some groups don't participate in the match?", "gold_chunk": 5902, "gold_doc": "library/re"}
+{"qid": 73, "question": "How can I run a coroutine from a different thread without blocking the main thread?", "gold_chunk": 1832, "gold_doc": "library/asyncio-task"}
+{"qid": 74, "question": "How do I override aliases defined in a .pdbrc file with a local file?", "gold_chunk": 5516, "gold_doc": "library/pdb"}
+{"qid": 75, "question": "How to set a new Content-Type header with a specific boundary parameter?", "gold_chunk": 3349, "gold_doc": "library/email.message"}
+{"qid": 76, "question": "How do I get the source lines of a file if it's not in the cache, and how does the cache work?", "gold_chunk": 4413, "gold_doc": "library/linecache"}
+{"qid": 77, "question": "What is the default directory prefix for platform-independent Python files on Unix?", "gold_chunk": 6868, "gold_doc": "library/sys"}
+{"qid": 78, "question": "How do I get the value of a specific header parameter from an email message in Python?", "gold_chunk": 3233, "gold_doc": "library/email.compat32-message"}
+{"qid": 79, "question": "How do I format a complex number with a specific precision and rounding mode?", "gold_chunk": 6645, "gold_doc": "library/string"}
+{"qid": 80, "question": "How can I use select.select() to wait for a timer to expire and also check for incoming connections on a socket?", "gold_chunk": 1146, "gold_doc": "howto/timerfd"}
+{"qid": 81, "question": "How do I get a list of loaded CA certificates?", "gold_chunk": 6484, "gold_doc": "library/ssl"}
+{"qid": 82, "question": "How to create a validator that checks if a value is one of a specific set of options?", "gold_chunk": 385, "gold_doc": "howto/descriptor"}
+{"qid": 83, "question": "How to specify a custom queue listener class in a logging configuration dictionary?", "gold_chunk": 4489, "gold_doc": "library/logging.config"}
+{"qid": 84, "question": "How do I create a Counter object from a string?", "gold_chunk": 2191, "gold_doc": "library/collections"}
+{"qid": 85, "question": "How does a weak reference compare to its referent if the referent has been deleted?", "gold_chunk": 8526, "gold_doc": "library/weakref"}
+{"qid": 86, "question": "Can I modify the file name and size of a file object before adding it to a tar archive?", "gold_chunk": 6965, "gold_doc": "library/tarfile"}
+{"qid": 87, "question": "How do I get an iterator for all elements in an ElementTree object?", "gold_chunk": 8781, "gold_doc": "library/xml.etree.elementtree"}
+{"qid": 88, "question": "How can I create a Future object that can be awaited by coroutines, and what is the recommended way to do so?", "gold_chunk": 1623, "gold_doc": "library/asyncio-future"}
+{"qid": 89, "question": "How do I encode a string iterator in a specific encoding with error handling?", "gold_chunk": 2062, "gold_doc": "library/codecs"}
+{"qid": 90, "question": "How do I specify a non-UTF-8 encoding for a Python source file?", "gold_chunk": 9895, "gold_doc": "tutorial/interpreter"}
+{"qid": 91, "question": "How can I ensure that my tests cover all possible values, including invalid ones?", "gold_chunk": 7029, "gold_doc": "library/test"}
+{"qid": 92, "question": "How do I ensure that setUpClass and tearDownClass methods are run for all tests in a class, even if an exception is raised in setUpClass?", "gold_chunk": 8294, "gold_doc": "library/unittest"}
+{"qid": 93, "question": "How do I configure a handler in the logging configuration to be used after a dependent handler has been configured?", "gold_chunk": 4478, "gold_doc": "library/logging.config"}
+{"qid": 94, "question": "How do I compare two aware datetime objects without considering their time zones?", "gold_chunk": 2781, "gold_doc": "library/datetime"}
+{"qid": 95, "question": "Can I use a full URL or just the hostname with a port number when creating a top_level_url object?", "gold_chunk": 1215, "gold_doc": "howto/urllib2"}
+{"qid": 96, "question": "What happens when a function call in ctypes returns an HRESULT code?", "gold_chunk": 2516, "gold_doc": "library/ctypes"}
+{"qid": 97, "question": "What is an async generator iterator in Python?", "gold_chunk": 6850, "gold_doc": "library/sys"}
+{"qid": 98, "question": "How do I know if a Future has been cancelled in Python?", "gold_chunk": 2284, "gold_doc": "library/concurrent.futures"}
+{"qid": 99, "question": "How can I specify a brief description for a command-line option in argparse?", "gold_chunk": 1301, "gold_doc": "library/argparse"}
+{"qid": 100, "question": "What happens to an expression list with at least one comma when it's displayed?", "gold_chunk": 9399, "gold_doc": "reference/expressions"}
+{"qid": 101, "question": "Why are implementation notes included in the Python documentation?", "gold_chunk": 9552, "gold_doc": "reference/introduction"}
+{"qid": 102, "question": "How can I import all submodules of a specific package without getting an ImportError?", "gold_chunk": 5608, "gold_doc": "library/pkgutil"}
+{"qid": 103, "question": "How can I get the bounding box of a specific cell in a Treeview widget?", "gold_chunk": 7310, "gold_doc": "library/tkinter.ttk"}
+{"qid": 104, "question": "How can I direct I/O availability signals to a specific thread in Linux?", "gold_chunk": 3507, "gold_doc": "library/fcntl"}
+{"qid": 105, "question": "How do I get the number of addresses in a network object?", "gold_chunk": 4294, "gold_doc": "library/ipaddress"}
+{"qid": 106, "question": "How do I transfer ownership of a socket when creating a connection with asyncio?", "gold_chunk": 1740, "gold_doc": "library/asyncio-stream"}
+{"qid": 107, "question": "How do I specify a custom Content-Type header when creating a MIMEApplication object?", "gold_chunk": 3369, "gold_doc": "library/email.mime"}
+{"qid": 108, "question": "How can I add default values to a mock object in unittest.mock without modifying the original class?", "gold_chunk": 8180, "gold_doc": "library/unittest.mock"}
+{"qid": 109, "question": "How do I match a range of characters in a regular expression?", "gold_chunk": 1017, "gold_doc": "howto/regex"}
+{"qid": 110, "question": "How to get the default locale settings in Python?", "gold_chunk": 4432, "gold_doc": "library/locale"}
+{"qid": 111, "question": "How do I access performance data in the Windows registry?", "gold_chunk": 8579, "gold_doc": "library/winreg"}
+{"qid": 112, "question": "Why do SWIG-generated wrappers to void functions fail in a multi-compiler environment?", "gold_chunk": 252, "gold_doc": "faq/windows"}
+{"qid": 113, "question": "How do I sort search results by a specific criteria in IMAP4?", "gold_chunk": 3982, "gold_doc": "library/imaplib"}
+{"qid": 114, "question": "What happens to tasks that are still running when an asynchronous iteration is cancelled?", "gold_chunk": 1828, "gold_doc": "library/asyncio-task"}
+{"qid": 115, "question": "Can path entries be anything that can be specified as a string, not just file system locations?", "gold_chunk": 9529, "gold_doc": "reference/import"}
+{"qid": 116, "question": "How do I read the entire contents of a file in Python?", "gold_chunk": 9878, "gold_doc": "tutorial/inputoutput"}
+{"qid": 117, "question": "How do I create an 'await' expression in Python?", "gold_chunk": 1485, "gold_doc": "library/ast"}
+{"qid": 118, "question": "Can I pass configuration data to a filter when creating it with dictConfig()?", "gold_chunk": 831, "gold_doc": "howto/logging-cookbook"}
+{"qid": 119, "question": "How can I check if a token is a soft keyword in Python?", "gold_chunk": 7622, "gold_doc": "library/token"}
+{"qid": 120, "question": "How can I simulate a signal in Python without it being handled by the default signal handler?", "gold_chunk": 1247, "gold_doc": "library/_thread"}
+{"qid": 121, "question": "What happens when I call `__next__()` on a generator that's already running?", "gold_chunk": 9340, "gold_doc": "reference/expressions"}
+{"qid": 122, "question": "How to calculate the probability of a new person being male given their height, weight, and foot size?", "gold_chunk": 6608, "gold_doc": "library/statistics"}
+{"qid": 123, "question": "What error is raised when I try to create a date with a month number outside of 1-12?", "gold_chunk": 1992, "gold_doc": "library/calendar"}
+{"qid": 124, "question": "How does Expat handle namespace declarations in XML elements?", "gold_chunk": 5760, "gold_doc": "library/pyexpat"}
+{"qid": 125, "question": "How can I register a function with a specific name using the CGIXMLRPCRequestHandler class?", "gold_chunk": 8894, "gold_doc": "library/xmlrpc.server"}
+{"qid": 126, "question": "How can I ensure that the filenames generated by a rotating file handler are sortable by date/time?", "gold_chunk": 4508, "gold_doc": "library/logging.handlers"}
+{"qid": 127, "question": "What flag is set when a code object is a coroutine function?", "gold_chunk": 4195, "gold_doc": "library/inspect"}
+{"qid": 128, "question": "How can I prevent users from relying on the position of an argument being passed to a function?", "gold_chunk": 9762, "gold_doc": "tutorial/controlflow"}
+{"qid": 129, "question": "How can I set a custom exception handler for an asyncio event loop?", "gold_chunk": 1590, "gold_doc": "library/asyncio-eventloop"}
+{"qid": 130, "question": "How to check if a message of a certain severity will be processed by a logger?", "gold_chunk": 4572, "gold_doc": "library/logging"}
+{"qid": 131, "question": "How do I specify the policy for a MIMEBase object when creating an email message?", "gold_chunk": 3367, "gold_doc": "library/email.mime"}
+{"qid": 132, "question": "How does the poll() function compare to select() in terms of performance?", "gold_chunk": 6012, "gold_doc": "library/select"}
+{"qid": 133, "question": "How do I set a relative tolerance for comparing floating point numbers in Python?", "gold_chunk": 4802, "gold_doc": "library/math"}
+{"qid": 134, "question": "How to check if a complex number has both real and imaginary parts that are finite?", "gold_chunk": 2020, "gold_doc": "library/cmath"}
+{"qid": 135, "question": "How do I compute a running checksum over the concatenation of several inputs using the Adler-32 checksum algorithm?", "gold_chunk": 8974, "gold_doc": "library/zlib"}
+{"qid": 136, "question": "How does the 'count' action in optparse handle the case where an option is specified multiple times on the command line?", "gold_chunk": 5143, "gold_doc": "library/optparse"}
+{"qid": 137, "question": "How can I efficiently insert new items into a sorted data structure while it's still being sorted?", "gold_chunk": 3754, "gold_doc": "library/heapq"}
+{"qid": 138, "question": "How do I bundle all my application's dependencies into a zip archive along with the application code?", "gold_chunk": 8916, "gold_doc": "library/zipapp"}
+{"qid": 139, "question": "How do I move the cursor to the beginning of a line in IDLE?", "gold_chunk": 3926, "gold_doc": "library/idle"}
+{"qid": 140, "question": "Can processes share data directly via memory without having to send messages between them?", "gold_chunk": 4868, "gold_doc": "library/multiprocessing.shared_memory"}
+{"qid": 141, "question": "How do I match a complex number in a Python literal pattern?", "gold_chunk": 9046, "gold_doc": "reference/compound_stmts"}
+{"qid": 142, "question": "How to get a decimal object with no sign?", "gold_chunk": 2932, "gold_doc": "library/decimal"}
+{"qid": 143, "question": "How do I write to a configuration file using configparser?", "gold_chunk": 2331, "gold_doc": "library/configparser"}
+{"qid": 144, "question": "How do I create a new key in the Windows registry if I already have a handle to it?", "gold_chunk": 8560, "gold_doc": "library/winreg"}
+{"qid": 145, "question": "How can I ensure that datetime.astimezone() returns the correct time zone offset regardless of the date or time?", "gold_chunk": 2814, "gold_doc": "library/datetime"}
+{"qid": 146, "question": "How can I specify the location where compiled byte-code files should be written?", "gold_chunk": 2246, "gold_doc": "library/compileall"}
+{"qid": 147, "question": "How do I display a string in boldface using the addstr() method?", "gold_chunk": 354, "gold_doc": "howto/curses"}
+{"qid": 148, "question": "What happens when an error occurs while encoding a string with a specific error handler?", "gold_chunk": 2073, "gold_doc": "library/codecs"}
+{"qid": 149, "question": "How can I avoid re-importing modules in each process when using the forkserver start method?", "gold_chunk": 4940, "gold_doc": "library/multiprocessing"}
+{"qid": 150, "question": "How does the flush() method affect the Expat parser?", "gold_chunk": 8795, "gold_doc": "library/xml.etree.elementtree"}
+{"qid": 151, "question": "How can I enable default warning handling for all warnings, including those ignored by default, in Python?", "gold_chunk": 8500, "gold_doc": "library/warnings"}
+{"qid": 152, "question": "What is the recommended way to handle security considerations for base64 encoding in Python?", "gold_chunk": 1921, "gold_doc": "library/base64"}
+{"qid": 153, "question": "How can I create a C callable function from a Python callable?", "gold_chunk": 2531, "gold_doc": "library/ctypes"}
+{"qid": 154, "question": "How do I create a bound method from a non-descriptor callable?", "gold_chunk": 3595, "gold_doc": "library/functools"}
+{"qid": 155, "question": "How do I test that a method calls another method on an object it receives as an argument?", "gold_chunk": 8004, "gold_doc": "library/unittest.mock-examples"}
+{"qid": 156, "question": "How do I create a connection between a parser and handler objects in a SAX application?", "gold_chunk": 8838, "gold_doc": "library/xml.sax"}
+{"qid": 157, "question": "How can I check if the GIL is disabled in a Python process?", "gold_chunk": 514, "gold_doc": "howto/free-threading-python"}
+{"qid": 158, "question": "What happens to init-only variables without default values when replacing an object with dataclasses?", "gold_chunk": 2705, "gold_doc": "library/dataclasses"}
+{"qid": 159, "question": "How do I get the line number where a syntax error occurred in Python?", "gold_chunk": 7675, "gold_doc": "library/traceback"}
+{"qid": 160, "question": "How do I report a problem with Python?", "gold_chunk": 9999, "gold_doc": "tutorial/whatnow"}
+{"qid": 161, "question": "How are the actual node classes for the abstract grammar defined?", "gold_chunk": 1402, "gold_doc": "library/ast"}
+{"qid": 162, "question": "How do I sort the results of glob.glob()?", "gold_chunk": 3668, "gold_doc": "library/glob"}
+{"qid": 163, "question": "How can I permanently remove deleted items from a mailbox?", "gold_chunk": 3975, "gold_doc": "library/imaplib"}
+{"qid": 164, "question": "How can I use resolve_name to convert a relative module name to an absolute one without having to check if the package is needed?", "gold_chunk": 4086, "gold_doc": "library/importlib"}
+{"qid": 165, "question": "Can a database path be used with the sqlite3.connect function, or is it only a string?", "gold_chunk": 6332, "gold_doc": "library/sqlite3"}
+{"qid": 166, "question": "How does the decimal module handle division by zero?", "gold_chunk": 2910, "gold_doc": "library/decimal"}
+{"qid": 167, "question": "How do I access a recipient's username from an email address in Python?", "gold_chunk": 3265, "gold_doc": "library/email.examples"}
+{"qid": 168, "question": "How can I import all modules from a package without having to list each one individually?", "gold_chunk": 9946, "gold_doc": "tutorial/modules"}
+{"qid": 169, "question": "How can I get the type and value of a Python object in GDB when debugging a CPython extension?", "gold_chunk": 581, "gold_doc": "howto/gdb_helpers"}
+{"qid": 170, "question": "Why does IDLE fail to import standard library modules when a user-written file with the same name is present?", "gold_chunk": 3944, "gold_doc": "library/idle"}
+{"qid": 171, "question": "How long can a client socket be used after a successful connection to a server?", "gold_chunk": 1099, "gold_doc": "howto/sockets"}
+{"qid": 172, "question": "How can I prevent the csv module from quoting fields that contain my custom quote character?", "gold_chunk": 2444, "gold_doc": "library/csv"}
+{"qid": 173, "question": "Is the default selector implementation the same on all platforms?", "gold_chunk": 6029, "gold_doc": "library/selectors"}
+{"qid": 174, "question": "How can I make the '.' character in a regular expression match newlines?", "gold_chunk": 1049, "gold_doc": "howto/regex"}
+{"qid": 175, "question": "What happens when the end of a file is reached before the complete separator is found while reading it with StreamReader?", "gold_chunk": 1747, "gold_doc": "library/asyncio-stream"}
+{"qid": 176, "question": "How do I put an item into a queue without blocking if no free slot is available?", "gold_chunk": 5788, "gold_doc": "library/queue"}
+{"qid": 177, "question": "What is the specific error code that is raised when a parser is suspended but then tries to process more input?", "gold_chunk": 5775, "gold_doc": "library/pyexpat"}
+{"qid": 178, "question": "How do I indicate the end of a compound statement when typing it interactively?", "gold_chunk": 9918, "gold_doc": "tutorial/introduction"}
+{"qid": 179, "question": "How do I run a Python script from the command line without having to type each line individually?", "gold_chunk": 10008, "gold_doc": "using/cmdline"}
+{"qid": 180, "question": "How can I avoid memory consumption issues caused by reference cycles in Python?", "gold_chunk": 4183, "gold_doc": "library/inspect"}
+{"qid": 181, "question": "How do I set the initial value of a StringIO object when opening it in 'w+' mode?", "gold_chunk": 4260, "gold_doc": "library/io"}
+{"qid": 182, "question": "How do I escape a single quote in an HTML attribute value?", "gold_chunk": 8846, "gold_doc": "library/xml.sax.utils"}
+{"qid": 183, "question": "How do I use the QueueHandler to send logging messages to a queue in a separate thread?", "gold_chunk": 4551, "gold_doc": "library/logging.handlers"}
+{"qid": 184, "question": "How to check if a mock object was called with a specific set of arguments?", "gold_chunk": 8076, "gold_doc": "library/unittest.mock"}
+{"qid": 185, "question": "How does the getopt function differ from the standard getopt function in terms of handling non-option arguments?", "gold_chunk": 3630, "gold_doc": "library/getopt"}
+{"qid": 186, "question": "How does the default policy for EmailMessage objects handle line endings?", "gold_chunk": 3331, "gold_doc": "library/email.message"}
+{"qid": 187, "question": "How do I read a binary file using the pickle module?", "gold_chunk": 5552, "gold_doc": "library/pickle"}
+{"qid": 188, "question": "How to get a copy of an element's attributes in a ContentHandler?", "gold_chunk": 8810, "gold_doc": "library/xml.sax.handler"}
+{"qid": 189, "question": "How can I parse a file containing multiple arguments, one per line, into a list of arguments in Python?", "gold_chunk": 1372, "gold_doc": "library/argparse"}
+{"qid": 190, "question": "What happens to a transport connection when the other end signals it won't send any more data?", "gold_chunk": 1703, "gold_doc": "library/asyncio-protocol"}
+{"qid": 191, "question": "How do I ensure that shared memory is properly cleaned up when using multiprocessing in Python?", "gold_chunk": 4871, "gold_doc": "library/multiprocessing.shared_memory"}
+{"qid": 192, "question": "How do I run a specific demo script from the turtledemo package?", "gold_chunk": 7813, "gold_doc": "library/turtle"}
+{"qid": 193, "question": "How do I tell the command prompt to run a Python script directly without needing to type the full path to the Python interpreter?", "gold_chunk": 242, "gold_doc": "faq/windows"}
+{"qid": 194, "question": "Can I use the same thread to acquire and release a lock multiple times without releasing it?", "gold_chunk": 7136, "gold_doc": "library/threading"}
+{"qid": 195, "question": "How do I get a dictionary with query variable names as keys and lists of values as values from a query string?", "gold_chunk": 8314, "gold_doc": "library/urllib.parse"}
+{"qid": 196, "question": "How can I display the instruction offset in the disassembled code?", "gold_chunk": 3052, "gold_doc": "library/dis"}
+{"qid": 197, "question": "How do I add a new alias to an existing enum member?", "gold_chunk": 3479, "gold_doc": "library/enum"}
+{"qid": 198, "question": "How do I create an IP network object from a string that defines the range of host addresses?", "gold_chunk": 644, "gold_doc": "howto/ipaddress"}
+{"qid": 199, "question": "Can I use a non-numeric keyword as an argument name in a format string?", "gold_chunk": 6621, "gold_doc": "library/string"}
+{"qid": 200, "question": "How can I make the default browser for a 'get()' call with no argument?", "gold_chunk": 8550, "gold_doc": "library/webbrowser"}
+{"qid": 201, "question": "How do I handle errors in a Python program?", "gold_chunk": 9301, "gold_doc": "reference/executionmodel"}
+{"qid": 202, "question": "Why does Python's `__radd__` method get precedence over `__add__` when both are implemented by different classes?", "gold_chunk": 5053, "gold_doc": "library/numbers"}
+{"qid": 203, "question": "How can I specify an attribute for each cell on the screen in Python?", "gold_chunk": 356, "gold_doc": "howto/curses"}
+{"qid": 204, "question": "How can I access multiple elements in an XML document at once?", "gold_chunk": 8659, "gold_doc": "library/xml.dom"}
+{"qid": 205, "question": "How do floating point numbers in Python represent decimal fractions?", "gold_chunk": 9838, "gold_doc": "tutorial/floatingpoint"}
+{"qid": 206, "question": "How do I get a binary file-like object from a mailbox object?", "gold_chunk": 4679, "gold_doc": "library/mailbox"}
+{"qid": 207, "question": "How to get the second last character of a string in Python?", "gold_chunk": 190, "gold_doc": "faq/programming"}
+{"qid": 208, "question": "How do I handle errors when receiving datagrams in asyncio?", "gold_chunk": 1706, "gold_doc": "library/asyncio-protocol"}
+{"qid": 209, "question": "Can a token be used to reset a context variable more than once?", "gold_chunk": 2407, "gold_doc": "library/contextvars"}
+{"qid": 210, "question": "How do I handle multipart ZIP files with Python?", "gold_chunk": 8921, "gold_doc": "library/zipfile"}
+{"qid": 211, "question": "How can I test if a tarfile is valid?", "gold_chunk": 6986, "gold_doc": "library/tarfile"}
+{"qid": 212, "question": "How do I know when all tasks have been processed from a queue?", "gold_chunk": 5790, "gold_doc": "library/queue"}
+{"qid": 213, "question": "How do I use the --count option with --file to generate a report on the execution of my program?", "gold_chunk": 7656, "gold_doc": "library/trace"}
+{"qid": 214, "question": "How do I create a custom HTTP handler for a WSGI server?", "gold_chunk": 8610, "gold_doc": "library/wsgiref"}
+{"qid": 215, "question": "How can I avoid a deadlock when using pipes with asyncio subprocess?", "gold_chunk": 1766, "gold_doc": "library/asyncio-subprocess"}
+{"qid": 216, "question": "How can I get the original headers of a BabylMessage object?", "gold_chunk": 4733, "gold_doc": "library/mailbox"}
+{"qid": 217, "question": "How do I limit the number of attached databases for a SQLite connection?", "gold_chunk": 6365, "gold_doc": "library/sqlite3"}
+{"qid": 218, "question": "How do I parse the start-line of an HTTP message using the parse_headers() function?", "gold_chunk": 3787, "gold_doc": "library/http.client"}
+{"qid": 219, "question": "How do I get a specific resource from a package in Python?", "gold_chunk": 5609, "gold_doc": "library/pkgutil"}
+{"qid": 220, "question": "How can I remove a specific signal from the signal mask of a thread?", "gold_chunk": 6127, "gold_doc": "library/signal"}
+{"qid": 221, "question": "Why does pathlib's path normalization change the meaning of a path when used with certain operating system APIs or command-line utilities?", "gold_chunk": 5496, "gold_doc": "library/pathlib"}
+{"qid": 222, "question": "How do I check if an epoll object is closed?", "gold_chunk": 6010, "gold_doc": "library/select"}
+{"qid": 223, "question": "How can I guess the content type of a file based on its extension in Python?", "gold_chunk": 3269, "gold_doc": "library/email.examples"}
+{"qid": 224, "question": "What is the value of the ascent metric for a font?", "gold_chunk": 7238, "gold_doc": "library/tkinter.font"}
+{"qid": 225, "question": "How do I change the current position of a memory-mapped file?", "gold_chunk": 4847, "gold_doc": "library/mmap"}
+{"qid": 226, "question": "How does the 'match' statement handle sequences where the number of non-star subpatterns is greater than the length of the subject sequence?", "gold_chunk": 9053, "gold_doc": "reference/compound_stmts"}
+{"qid": 227, "question": "How do I create a new instance of a class in Python?", "gold_chunk": 9693, "gold_doc": "tutorial/classes"}
+{"qid": 228, "question": "How can I configure logging to rotate files every 300 seconds?", "gold_chunk": 757, "gold_doc": "howto/logging-cookbook"}
+{"qid": 229, "question": "How do I append a new ZIP file to an existing file?", "gold_chunk": 8926, "gold_doc": "library/zipfile"}
+{"qid": 230, "question": "How can I prevent a timing attack when comparing two strings using a hash function?", "gold_chunk": 3762, "gold_doc": "library/hmac"}
+{"qid": 231, "question": "How do I convert a local time tuple to a UTC time?", "gold_chunk": 7172, "gold_doc": "library/time"}
+{"qid": 232, "question": "How do I represent a bare address in Python's email.headerregistry library?", "gold_chunk": 3324, "gold_doc": "library/email.headerregistry"}
+{"qid": 233, "question": "Why is the __builtins__ variable in a module's globals set to either the module itself or its __dict__ attribute?", "gold_chunk": 1959, "gold_doc": "library/builtins"}
+{"qid": 234, "question": "How can I make the Python xmlrpc.client library return 'None' as a string in XML instead of raising a TypeError?", "gold_chunk": 8855, "gold_doc": "library/xmlrpc.client"}
+{"qid": 235, "question": "In Python, what happens to unbound local variables in class definitions?", "gold_chunk": 9293, "gold_doc": "reference/executionmodel"}
+{"qid": 236, "question": "How do I allow 8-bit characters to be input in a curses program?", "gold_chunk": 2597, "gold_doc": "library/curses"}
+{"qid": 237, "question": "How can I run a Python script from the command line and have it execute as the main module, even if it's not in a directory with a __main__.py file?", "gold_chunk": 10013, "gold_doc": "using/cmdline"}
+{"qid": 238, "question": "What happens to callbacks registered with a context manager when the context manager is garbage collected?", "gold_chunk": 2380, "gold_doc": "library/contextlib"}
+{"qid": 239, "question": "How can I prevent pip from being installed in a virtual environment?", "gold_chunk": 8466, "gold_doc": "library/venv"}
+{"qid": 240, "question": "Can I use the context manager to redirect sys.stdout in a threaded application?", "gold_chunk": 2374, "gold_doc": "library/contextlib"}
+{"qid": 241, "question": "How are unreleased versions of Python identified?", "gold_chunk": 69, "gold_doc": "faq/general"}
+{"qid": 242, "question": "How can I check if my Python script is being run directly or being imported as a module?", "gold_chunk": 1229, "gold_doc": "library/__main__"}
+{"qid": 243, "question": "How do I use a ScrolledText widget to achieve most normal geometry management behavior?", "gold_chunk": 7246, "gold_doc": "library/tkinter.scrolledtext"}
+{"qid": 244, "question": "What should be returned to signal the end of a child process when using spawn?", "gold_chunk": 5707, "gold_doc": "library/pty"}
+{"qid": 245, "question": "How do I turn off line buffering on a terminal when using cbreak mode?", "gold_chunk": 2586, "gold_doc": "library/curses"}
+{"qid": 246, "question": "How can I customize the User-Agent header sent by the URL opener?", "gold_chunk": 8411, "gold_doc": "library/urllib.request"}
+{"qid": 247, "question": "How do I write a warning to a file instead of sys.stderr?", "gold_chunk": 8505, "gold_doc": "library/warnings"}
+{"qid": 248, "question": "How to call a method on an object with variable arguments?", "gold_chunk": 50, "gold_doc": "faq/extending"}
+{"qid": 249, "question": "How do I disable automatic garbage collection in Python?", "gold_chunk": 3613, "gold_doc": "library/gc"}
+{"qid": 250, "question": "How do I send a file over a transport in asyncio without using the sendfile system call?", "gold_chunk": 1572, "gold_doc": "library/asyncio-eventloop"}
+{"qid": 251, "question": "What is the default scheme used when Python or a component is installed on Windows?", "gold_chunk": 6907, "gold_doc": "library/sysconfig"}
+{"qid": 252, "question": "How do I check if a file exists before trying to open it as a resource?", "gold_chunk": 4018, "gold_doc": "library/importlib.resources.abc"}
+{"qid": 253, "question": "How do I use a Shelf object as a context manager in Python?", "gold_chunk": 6046, "gold_doc": "library/shelve"}
+{"qid": 254, "question": "How can I ensure that the filename generated by tempfile.mkstemp() has a consistent suffix?", "gold_chunk": 7010, "gold_doc": "library/tempfile"}
+{"qid": 255, "question": "How do I add Python to an Xcode project?", "gold_chunk": 10130, "gold_doc": "using/ios"}
+{"qid": 256, "question": "How can I redirect a subprocess's standard error to its standard output?", "gold_chunk": 1764, "gold_doc": "library/asyncio-subprocess"}
+{"qid": 257, "question": "How do I generate individual 'key=value' pairs from a sequence of values when using the query argument in urllib.parse?", "gold_chunk": 8338, "gold_doc": "library/urllib.parse"}
+{"qid": 258, "question": "How can I wake up a task that is waiting for an event to be set?", "gold_chunk": 1777, "gold_doc": "library/asyncio-sync"}
+{"qid": 259, "question": "How can I create a Fraction instance from a string with underscores in version 3.11 or later?", "gold_chunk": 3545, "gold_doc": "library/fractions"}
+{"qid": 260, "question": "How do I register a file object to be monitored for I/O events?", "gold_chunk": 6033, "gold_doc": "library/selectors"}
+{"qid": 261, "question": "How can I create cached byte-code files for Python libraries at installation time?", "gold_chunk": 2243, "gold_doc": "library/compileall"}
+{"qid": 262, "question": "How do I write test functions for a Python module?", "gold_chunk": 106, "gold_doc": "faq/library"}
+{"qid": 263, "question": "How do I check if a completer function is set for the readline library?", "gold_chunk": 5936, "gold_doc": "library/readline"}
+{"qid": 264, "question": "How do I use Python's flexible arrays?", "gold_chunk": 9670, "gold_doc": "tutorial/appetite"}
+{"qid": 265, "question": "How to use the readline name of a completion key to enable automatic command completion in a custom interpreter?", "gold_chunk": 2025, "gold_doc": "library/cmd"}
+{"qid": 266, "question": "How does the accuracy of the clock affect the profiler's measurements?", "gold_chunk": 5698, "gold_doc": "library/profile"}
+{"qid": 267, "question": "What happens to the policy of a message when it is passed to a generator?", "gold_chunk": 3394, "gold_doc": "library/email.policy"}
+{"qid": 268, "question": "How can I avoid timing attacks when comparing the output of hmac.digest() to an externally supplied digest?", "gold_chunk": 3761, "gold_doc": "library/hmac"}
+{"qid": 269, "question": "How can I debug a function call using eval()?", "gold_chunk": 1935, "gold_doc": "library/bdb"}
+{"qid": 270, "question": "How can I override settings in the global py.ini file if I don't have write access to the py.ini file next to the py.exe launcher?", "gold_chunk": 10233, "gold_doc": "using/windows"}
+{"qid": 271, "question": "How do I add the Python standard library to my Android app?", "gold_chunk": 10003, "gold_doc": "using/android"}
+{"qid": 272, "question": "How do I pass a value to a coroutine when resuming it, and what value should I pass if I'm using it for the first time?", "gold_chunk": 274, "gold_doc": "howto/a-conceptual-overview-of-asyncio"}
+{"qid": 273, "question": "How do I see the source code of an object in the debugger?", "gold_chunk": 5525, "gold_doc": "library/pdb"}
+{"qid": 274, "question": "Why is a FileExistsError raised when trying to compile a Python file that is a symlink or non-regular file?", "gold_chunk": 5718, "gold_doc": "library/py_compile"}
+{"qid": 275, "question": "How do I handle HTTP errors in a custom opener handler?", "gold_chunk": 8374, "gold_doc": "library/urllib.request"}
+{"qid": 276, "question": "How to convert a base64 encoded string to its original binary data in Python?", "gold_chunk": 8869, "gold_doc": "library/xmlrpc.client"}
+{"qid": 277, "question": "What happens when I pass both a filename and a stream to the logging function?", "gold_chunk": 4639, "gold_doc": "library/logging"}
+{"qid": 278, "question": "How can I check if a socket is done with a read operation on Windows?", "gold_chunk": 1121, "gold_doc": "howto/sockets"}
+{"qid": 279, "question": "What happens to objects with a __del__() method in Python 3.4 and later?", "gold_chunk": 3623, "gold_doc": "library/gc"}
+{"qid": 280, "question": "How can I determine if a given path points to a FIFO (or a symbolic link to a FIFO)?", "gold_chunk": 5469, "gold_doc": "library/pathlib"}
+{"qid": 281, "question": "Is tkinter usually bundled with Python?", "gold_chunk": 7225, "gold_doc": "library/tk"}
+{"qid": 282, "question": "How do I generate documentation for a module in Python?", "gold_chunk": 2972, "gold_doc": "library/development"}
+{"qid": 283, "question": "How do I add a header to a WSGI response with a filename parameter?", "gold_chunk": 8606, "gold_doc": "library/wsgiref"}
+{"qid": 284, "question": "Can I use multiprocessing in an iOS app?", "gold_chunk": 4211, "gold_doc": "library/intro"}
+{"qid": 285, "question": "How do I pass an io.IOBase object to a function in the fcntl module?", "gold_chunk": 3504, "gold_doc": "library/fcntl"}
+{"qid": 286, "question": "How can I create a new subnet with a larger prefix length from an existing network definition?", "gold_chunk": 4297, "gold_doc": "library/ipaddress"}
+{"qid": 287, "question": "How to specify an SSL context when creating a SMTP connection without using a keyfile and a certfile?", "gold_chunk": 6175, "gold_doc": "library/smtplib"}
+{"qid": 288, "question": "Will a temporary file created with tempfile.TemporaryFile() be deleted immediately after it's closed?", "gold_chunk": 7001, "gold_doc": "library/tempfile"}
+{"qid": 289, "question": "How can I check if a character is a hexadecimal digit?", "gold_chunk": 2576, "gold_doc": "library/curses.ascii"}
+{"qid": 290, "question": "How do I change the values of a section in a configparser object, and will the changes be reflected in the original parser?", "gold_chunk": 2310, "gold_doc": "library/configparser"}
+{"qid": 291, "question": "How can I create a Shelve subclass that opens a file using dbm.open()?", "gold_chunk": 6048, "gold_doc": "library/shelve"}
+{"qid": 292, "question": "How can I use the fields() function to get information about a dataclass field?", "gold_chunk": 2700, "gold_doc": "library/dataclasses"}
+{"qid": 293, "question": "How do I get the preferred scheme for the user directory in Python?", "gold_chunk": 6922, "gold_doc": "library/sysconfig"}
+{"qid": 294, "question": "How do I filter out the memory allocations of a specific module using tracemalloc?", "gold_chunk": 7713, "gold_doc": "library/tracemalloc"}
+{"qid": 295, "question": "Can I create a weak reference to a built-in type like list or dict?", "gold_chunk": 8523, "gold_doc": "library/weakref"}
+{"qid": 296, "question": "How can I use asyncio.Queue to distribute workload between multiple tasks?", "gold_chunk": 1730, "gold_doc": "library/asyncio-queue"}
+{"qid": 297, "question": "How can I add a character set alias to the global charset registry?", "gold_chunk": 3206, "gold_doc": "library/email.charset"}
+{"qid": 298, "question": "How does the http.cookiejar library determine which cookies to check for a specific domain?", "gold_chunk": 3825, "gold_doc": "library/http.cookiejar"}
+{"qid": 299, "question": "Can I use the Python standard library's networking functions on Emscripten?", "gold_chunk": 4207, "gold_doc": "library/intro"}
