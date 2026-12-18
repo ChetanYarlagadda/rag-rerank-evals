@@ -2,7 +2,7 @@
 
 <img src="docs/banner.png" alt="Does a reranker earn its second? A RAG system over the Python docs that measures every retrieval choice on 300 questions." width="100%">
 
-<br><br>
+<br>
 
 [![CI](https://github.com/ChetanYarlagadda/rag-rerank-evals/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanYarlagadda/rag-rerank-evals/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.13-1b1b1f?style=flat-square&logo=python&logoColor=white)
